@@ -1,5 +1,5 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" />, I'm M Waqas Rashid</h1>
-<h3 align="center">Full-Stack Developer from Pakistan 🇵🇰 · AI Engineering & Evaluations</h3>
+<h3 align="center">AI Engineer from Pakistan 🇵🇰 · LLM Systems, RAG & Evaluations</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=waqas-rashid1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -8,12 +8,13 @@
 </p>
 
 <p align="center">
-  I build web applications and ship AI systems — RAG, agents, and evals — documenting the journey in public.
+  I design and ship production AI systems — RAG pipelines, agents, and LLM integrations — with a heavy focus on<br/>
+  <b>evaluation design, quality benchmarks, and reliable deployment.</b>
 </p>
 
 <p align="center">
   <a href="https://github.com/waqas-rashid1/ai-engineering-roadmap">
-    <img src="https://img.shields.io/badge/📚%20AI%20Engineering%20Roadmap-at%20least%201%20project%2Fweek-40916c?style=for-the-badge" alt="AI Engineering Roadmap" />
+    <img src="https://img.shields.io/badge/📚%20Open%20Source-AI%20Engineering%20Roadmap%20%26%20Builds-40916c?style=for-the-badge" alt="AI Engineering Roadmap" />
   </a>
 </p>
 
@@ -22,27 +23,53 @@
 <h3 align="center">💻 Tech Stack</h3>
 
 <p align="center">
+  <b>AI / LLM</b><br/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=d4a574" alt="Claude" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/RAG-52b788?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Agents-40916c?style=flat-square" alt="Agents" />
   <img src="https://img.shields.io/badge/Evals-2d6a4f?style=flat-square" alt="Evals" />
-  <br/>
+</p>
+
+<p align="center">
+  <b>Backend & Data</b><br/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Vector%20DBs-Chroma%20%7C%20Pinecone-6c757d?style=flat-square" alt="Vector DBs" />
+</p>
+
+<p align="center">
+  <b>Frontend & Infra</b><br/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ---
 
-<h3 align="center">🌱 Currently Learning</h3>
+<h3 align="center">🌱 Currently Exploring</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20Engineering-40916c?style=for-the-badge" alt="AI Engineering" />
-  <img src="https://img.shields.io/badge/AI%20Evaluations-2d6a4f?style=for-the-badge" alt="AI Evaluations" />
+  <img src="https://img.shields.io/badge/Multi--Agent%20Systems-40916c?style=for-the-badge" alt="Multi-Agent Systems" />
+  <img src="https://img.shields.io/badge/LLM%20Inference%20Optimization-2d6a4f?style=for-the-badge" alt="LLM Inference Optimization" />
+  <img src="https://img.shields.io/badge/LLMOps%20%26%20Observability-52b788?style=for-the-badge" alt="LLMOps & Observability" />
+  <br/>
+  <img src="https://img.shields.io/badge/Fine--tuning%20%26%20Alignment-6f42c1?style=for-the-badge" alt="Fine-tuning & Alignment" />
+  <img src="https://img.shields.io/badge/Kubernetes%20at%20Scale-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes at Scale" />
+  <img src="https://img.shields.io/badge/Model%20Distillation-0d1117?style=for-the-badge" alt="Model Distillation" />
 </p>
 
 ---
@@ -96,5 +123,5 @@
 </p>
 
 <p align="center">
-  <i>If my open-source work or roadmap helps you, consider supporting — it keeps the builds coming.</i>
+  <i>If my open-source work helps you, consider supporting — it keeps the builds coming.</i>
 </p>
