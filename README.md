@@ -87,8 +87,10 @@
 <h3 align="center">📈 GitHub Stats</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=waqas-rashid1&show_icons=true&theme=radical&count_private=true&hide_border=true" alt="GitHub Stats" />
-  &nbsp;&nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=waqas-rashid1&theme=radical" alt="GitHub profile activity" />
+</p>
+
+<p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=waqas-rashid1&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
