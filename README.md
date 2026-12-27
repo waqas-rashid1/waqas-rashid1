@@ -1,5 +1,5 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" />, I'm M Waqas Rashid</h1>
-<h3 align="center">AI Engineer from Pakistan 🇵🇰 · LLM Systems, RAG & Evaluations</h3>
+<h3 align="center">Software engineer focused on AI evaluations, agent reliability &amp; developer tools</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=waqas-rashid1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -8,9 +8,35 @@
 </p>
 
 <p align="center">
-  I design and ship production AI systems — RAG pipelines, agents, and LLM integrations — with a heavy focus on<br/>
-  <b>evaluation design, quality benchmarks, and reliable deployment.</b>
+  I bring 1.5 years of hands-on AI evaluation experience, including work with<br/>
+  Terminal-Bench 1.0–4.0, SwarmBench, and OSWorld.
 </p>
+
+<p align="center">
+  I build tools that make agent failures reproducible and improvements measurable.<br/>
+  My interests span evaluation design, agent reliability, RAG, and practical AI applications.
+</p>
+
+<p align="center">
+  <a href="https://github.com/waqas-rashid1/agent-tape"><img src="https://img.shields.io/badge/AgentTape-Replay%20%26%20verification-1f6feb?style=for-the-badge" alt="AgentTape" /></a>
+  <a href="https://github.com/waqas-rashid1/spec2eval"><img src="https://img.shields.io/badge/Spec2Eval-Reproducible%20evals-238636?style=for-the-badge" alt="Spec2Eval" /></a>
+</p>
+
+---
+
+### AI evaluation experience
+
+- **1.5 years of hands-on evaluation work** with [Terminal-Bench](https://www.tbench.ai/) versions 1.0–4.0, SwarmBench, and [OSWorld](https://os-world.github.io/).
+- I focus on reproducible tasks, clear success criteria, failure analysis, and evidence-backed comparisons of agent behavior.
+
+---
+
+### Selected work
+
+- **[AgentTape](https://github.com/waqas-rashid1/agent-tape)** — Records coding-agent runs, replays them with frozen model and tool I/O, and checks whether a proposed fix is supported by the recorded evidence. The project is pre-1.0 and documents its replay limits.
+- **[Spec2Eval](https://github.com/waqas-rashid1/spec2eval)** — Turns coding-agent failures and Git bug fixes into reproducible evaluation tasks, with baseline and reference-fix checks and documented pilot results.
+- **[Elevatr](https://github.com/waqas-rashid1/Elevatr)** — A deployed Django job-tracking platform with live job discovery and semantic job suggestions using sentence-transformers.
+- **[AI Engineering Roadmap](https://github.com/waqas-rashid1/ai-engineering-roadmap)** — A learn-by-building collection of AI projects, including RAG and support workflows with evaluation scripts.
 
 <p align="center">
   <a href="https://github.com/waqas-rashid1/ai-engineering-roadmap">
@@ -74,6 +100,8 @@
 
 ---
 
+<p align="center">Interested in AI engineering roles focused on agent evaluation, reliability, and developer tools.</p>
+
 <h3 align="center">📬 Contact</h3>
 
 <p align="center">
@@ -87,15 +115,15 @@
 <h3 align="center">📈 GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=waqas-rashid1&theme=radical" alt="GitHub profile activity" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=waqas-rashid1&theme=github_dark" alt="GitHub profile activity" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=waqas-rashid1&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=waqas-rashid1&theme=github-dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=waqas-rashid1&theme=dracula&area=true&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=waqas-rashid1&theme=github-dark&area=true&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
@@ -103,7 +131,7 @@
 <h3 align="center">🏅 Most Used Languages</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waqas-rashid1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waqas-rashid1&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
