@@ -20,7 +20,7 @@ AI benchmarking and agent evaluation across **Terminal-Bench 1.0–4.0, SwarmBen
 
 <p>
   <a href="https://www.tbench.ai/"><img src="assets/badges/terminal-bench.svg" alt="Terminal-Bench" /></a>
-  <a href="https://github.com/x66ccff/swarmbench"><img src="assets/badges/swarmbench.svg" alt="SwarmBench" /></a>
+  <a href="https://swarmbench.com/"><img src="assets/badges/swarmbench.svg" alt="SwarmBench" /></a>
   <a href="https://www.swebench.com/"><img src="assets/badges/swe-bench.svg" alt="SWE-bench" /></a>
   <a href="https://os-world.github.io/"><img src="assets/badges/osworld.svg" alt="OSWorld" /></a>
 </p>

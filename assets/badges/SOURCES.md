@@ -6,7 +6,7 @@ These compact badges identify tools and benchmarks; they do not imply affiliatio
 - Terminal-Bench: [official site icon](https://www.tbench.ai/fav.png), embedded without changing the source image.
 - SWE-bench: [official SWE-bench llama](https://www.swebench.com/img/swe-llama.svg), scaled for the badge.
 - OSWorld: [official project site icon](https://osworld-v1.xlang.ai/static/images/favicon.png), embedded without changing the source image, on a white tile for contrast.
-- SwarmBench: plain name badge linking to [the original paper-linked repository](https://github.com/x66ccff/swarmbench). No standalone logo was found in that repository; no logo from another project is used.
+- SwarmBench: badge uses the [SwarmBench website favicon](https://swarmbench.com/assets/swarmbench/favicon/favicon.svg) and links to [swarmbench.com](https://swarmbench.com/).
 
 ## LobeHub icon license
 
