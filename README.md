@@ -18,26 +18,15 @@ More: [AI Engineering Roadmap](https://github.com/waqas-rashid1/ai-engineering-r
 
 AI benchmarking and agent evaluation across **Terminal-Bench 1.0–4.0, SwarmBench, and OSWorld**.
 
-## Tech Stack
+## Engineering Stack
 
 <p>
-  <b>AI &amp; Agents</b><br/>
+  <b>Backend &amp; Data Systems</b><br/>
+  API development, service integration, and relational, document, and vector data.<br/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=d4a574" alt="Claude" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/RAG-52b788?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Agents-40916c?style=flat-square" alt="Agents" />
-  <img src="https://img.shields.io/badge/Evals-2d6a4f?style=flat-square" alt="Evals" />
-</p>
-
-<p>
-  <b>Backend &amp; Data</b><br/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
@@ -45,14 +34,33 @@ AI benchmarking and agent evaluation across **Terminal-Bench 1.0–4.0, SwarmBen
 </p>
 
 <p>
-  <b>Frontend &amp; Infrastructure</b><br/>
+  <b>Applied AI &amp; Agent Tooling</b><br/>
+  LLM integration, retrieval pipelines, reproducible evaluations, and fix verification.<br/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=d4a574" alt="Claude" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/RAG%20Pipelines-52b788?style=flat-square" alt="RAG Pipelines" />
+  <img src="https://img.shields.io/badge/Agent%20Tooling-40916c?style=flat-square" alt="Agent Tooling" />
+  <img src="https://img.shields.io/badge/Evaluation%20Pipelines-2d6a4f?style=flat-square" alt="Evaluation Pipelines" />
+</p>
+
+<p>
+  <b>Product &amp; Frontend Engineering</b><br/>
+  Full-stack applications, developer interfaces, and internal tools.<br/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
+
+<p>
+  <b>Cloud &amp; Delivery</b><br/>
+  Containerized deployment, cloud infrastructure, and CI/CD workflows.<br/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
