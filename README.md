@@ -1,57 +1,27 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" />, I'm M Waqas Rashid</h1>
-<h3 align="center">Software Engineer from Pakistan 🇵🇰</h3>
+# M Waqas Rashid
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=waqas-rashid1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/waqas-rashid1?label=Followers&style=flat-square" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/waqas-rashid1?label=Stars&style=flat-square" alt="GitHub Stars" />
-</p>
+**Software Engineer · AI Systems & Full-Stack Products**
 
-<p align="center">
-  Architecting and shipping AI systems and full-stack products, with a focus on<br/>
-  <b>reliability, agent performance, and measurable outcomes.</b>
-</p>
+I architect and ship AI systems and full-stack products, with a focus on reliability, agent performance, and measurable outcomes.
 
----
+## Selected Open-Source Work
 
-<h3 align="center">🌱 Currently Studying</h3>
+Currently developing:
 
-<p align="center">
-  <img src="https://img.shields.io/badge/System%20Design-1f6feb?style=for-the-badge" alt="System Design" />
-  <img src="https://img.shields.io/badge/Cloud%20Architecture-326CE5?style=for-the-badge" alt="Cloud Architecture" />
-  <img src="https://img.shields.io/badge/Infrastructure%20as%20Code-6f42c1?style=for-the-badge" alt="Infrastructure as Code" />
-  <img src="https://img.shields.io/badge/Multi--Agent%20Systems%20%26%20Orchestration-40916c?style=for-the-badge" alt="Multi-Agent Systems &amp; Orchestration" />
-</p>
+- **[AgentTape](https://github.com/waqas-rashid1/agent-tape)** — Record and replay coding-agent runs to compare traces and verify fixes against recorded evidence.
+- **[Spec2Eval](https://github.com/waqas-rashid1/spec2eval)** — Turn agent failures and Git bug fixes into reproducible evaluation tasks with baseline-to-fix validation.
+- **[DeskBurrow](https://github.com/waqas-rashid1/deskburrow)** — A desktop workbench for coding agents, bringing activity, chats, and approvals into one place.
 
----
+More: [AI Engineering Roadmap](https://github.com/waqas-rashid1/ai-engineering-roadmap).
 
-<h3 align="center">🔬 Recent Experience</h3>
+## Recent Experience
 
-<p align="center">
-  AI benchmarking and agent evaluation across<br/>
-  <b>Terminal-Bench 1.0–4.0, SwarmBench, and OSWorld.</b>
-</p>
+AI benchmarking and agent evaluation across **Terminal-Bench 1.0–4.0, SwarmBench, and OSWorld**.
 
----
+## Tech Stack
 
-<h3 align="center">🛠️ Open Source — Currently Working On</h3>
-
-- **[AgentTape](https://github.com/waqas-rashid1/agent-tape)** — Records and replays coding-agent runs to compare execution traces and verify fixes against recorded evidence.
-- **[Spec2Eval](https://github.com/waqas-rashid1/spec2eval)** — Turns coding-agent failures and Git bug fixes into reproducible evaluation tasks with baseline-to-fix validation.
-- **[DeskBurrow](https://github.com/waqas-rashid1/deskburrow)** — A local desktop workbench for coding agents, with activity visualization, chat management, and approval controls.
-
-<p align="center">
-  <a href="https://github.com/waqas-rashid1/ai-engineering-roadmap">
-    <img src="https://img.shields.io/badge/📚%20Open%20Source-AI%20Engineering%20Roadmap%20%26%20Builds-40916c?style=for-the-badge" alt="AI Engineering Roadmap" />
-  </a>
-</p>
-
----
-
-<h3 align="center">💻 Tech Stack</h3>
-
-<p align="center">
-  <b>AI / LLM</b><br/>
+<p>
+  <b>AI &amp; Agents</b><br/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
@@ -63,8 +33,8 @@
   <img src="https://img.shields.io/badge/Evals-2d6a4f?style=flat-square" alt="Evals" />
 </p>
 
-<p align="center">
-  <b>Backend & Data</b><br/>
+<p>
+  <b>Backend &amp; Data</b><br/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
@@ -74,8 +44,8 @@
   <img src="https://img.shields.io/badge/Vector%20DBs-Chroma%20%7C%20Pinecone-6c757d?style=flat-square" alt="Vector DBs" />
 </p>
 
-<p align="center">
-  <b>Frontend & Infra</b><br/>
+<p>
+  <b>Frontend &amp; Infrastructure</b><br/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -87,18 +57,18 @@
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
----
+## Currently Exploring
 
-<h3 align="center">📬 Contact</h3>
+System design, cloud architecture, infrastructure as code, and multi-agent orchestration.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/waqas-rashid1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:waqasdotenv@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
+## Contact
 
----
+[LinkedIn](https://www.linkedin.com/in/waqas-rashid1) · [waqasdotenv@gmail.com](mailto:waqasdotenv@gmail.com)
 
-<h3 align="center">📈 GitHub Stats</h3>
+<details>
+<summary><b>GitHub Activity</b> — expand to view stats and graphs</summary>
+
+<br/>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=waqas-rashid1&theme=radical" alt="GitHub profile activity" />
@@ -112,17 +82,15 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=waqas-rashid1&theme=dracula&area=true&hide_border=true" alt="Contribution Graph" />
 </p>
 
----
-
-<h3 align="center">🏅 Most Used Languages</h3>
+<h3>Most Used Languages</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waqas-rashid1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
----
+</details>
 
-<h3 align="center">🐍 Contribution Snake</h3>
+### Contribution Snake
 
 <p align="center">
   <img src="https://waqas-rashid1.github.io/snk/github-contribution-grid-snake-ocean.gif" alt="Contribution snake animation" />
@@ -130,14 +98,4 @@
 
 ---
 
-<h3 align="center">🖤 Support & Sponsor</h3>
-
-<p align="center">
-  <a href="https://opencollective.com/elevatr">
-    <img src="https://raw.githubusercontent.com/waqas-rashid1/waqas-rashid1/main/collective-button.png" width="160" alt="Sponsor on Open Collective" />
-  </a>
-</p>
-
-<p align="center">
-  <i>If my open-source work helps you, consider supporting — it keeps the builds coming.</i>
-</p>
+If my open-source work helps you, [consider supporting it](https://opencollective.com/elevatr).
