@@ -1,5 +1,5 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" />, I'm M Waqas Rashid</h1>
-<h3 align="center">AI Engineer from Pakistan 🇵🇰 · LLM Systems, RAG & Evaluations</h3>
+<h3 align="center">Software Engineer from Pakistan 🇵🇰</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=waqas-rashid1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -8,9 +8,37 @@
 </p>
 
 <p align="center">
-  I design and ship production AI systems — RAG pipelines, agents, and LLM integrations — with a heavy focus on<br/>
-  <b>evaluation design, quality benchmarks, and reliable deployment.</b>
+  Architecting and shipping AI systems and full-stack products, with a focus on<br/>
+  <b>reliability, agent performance, and measurable outcomes.</b>
 </p>
+
+---
+
+<h3 align="center">🌱 Currently Studying</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/System%20Design-1f6feb?style=for-the-badge" alt="System Design" />
+  <img src="https://img.shields.io/badge/Cloud%20Architecture-326CE5?style=for-the-badge" alt="Cloud Architecture" />
+  <img src="https://img.shields.io/badge/Infrastructure%20as%20Code-6f42c1?style=for-the-badge" alt="Infrastructure as Code" />
+  <img src="https://img.shields.io/badge/Multi--Agent%20Systems%20%26%20Orchestration-40916c?style=for-the-badge" alt="Multi-Agent Systems &amp; Orchestration" />
+</p>
+
+---
+
+<h3 align="center">🔬 Recent Experience</h3>
+
+<p align="center">
+  AI benchmarking and agent evaluation across<br/>
+  <b>Terminal-Bench 1.0–4.0, SwarmBench, and OSWorld.</b>
+</p>
+
+---
+
+<h3 align="center">🛠️ Open Source — Currently Working On</h3>
+
+- **[AgentTape](https://github.com/waqas-rashid1/agent-tape)** — Records and replays coding-agent runs to compare execution traces and verify fixes against recorded evidence.
+- **[Spec2Eval](https://github.com/waqas-rashid1/spec2eval)** — Turns coding-agent failures and Git bug fixes into reproducible evaluation tasks with baseline-to-fix validation.
+- **[DeskBurrow](https://github.com/waqas-rashid1/deskburrow)** — A local desktop workbench for coding agents, with activity visualization, chat management, and approval controls.
 
 <p align="center">
   <a href="https://github.com/waqas-rashid1/ai-engineering-roadmap">
@@ -55,21 +83,8 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
-
----
-
-<h3 align="center">🌱 Currently Exploring</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Multi--Agent%20Systems-40916c?style=for-the-badge" alt="Multi-Agent Systems" />
-  <img src="https://img.shields.io/badge/LLM%20Inference%20Optimization-2d6a4f?style=for-the-badge" alt="LLM Inference Optimization" />
-  <img src="https://img.shields.io/badge/LLMOps%20%26%20Observability-52b788?style=for-the-badge" alt="LLMOps & Observability" />
-  <br/>
-  <img src="https://img.shields.io/badge/Fine--tuning%20%26%20Alignment-6f42c1?style=for-the-badge" alt="Fine-tuning & Alignment" />
-  <img src="https://img.shields.io/badge/Kubernetes%20at%20Scale-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes at Scale" />
-  <img src="https://img.shields.io/badge/Model%20Distillation-0d1117?style=for-the-badge" alt="Model Distillation" />
 </p>
 
 ---
@@ -78,8 +93,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/waqas-rashid1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/wow.qas"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:waqasdotdev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="mailto:waqasdotenv@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 ---
