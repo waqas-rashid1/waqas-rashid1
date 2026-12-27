@@ -16,7 +16,14 @@ More: [AI Engineering Roadmap](https://github.com/waqas-rashid1/ai-engineering-r
 
 ## Recent Experience
 
-AI benchmarking and agent evaluation across **Terminal-Bench 1.0–4.0, SwarmBench, and OSWorld**.
+AI benchmarking and agent evaluation across **Terminal-Bench 1.0–4.0, SwarmBench, SWE-bench, and OSWorld**.
+
+<p>
+  <a href="https://www.tbench.ai/"><img src="assets/badges/terminal-bench.svg" alt="Terminal-Bench" /></a>
+  <a href="https://github.com/x66ccff/swarmbench"><img src="assets/badges/swarmbench.svg" alt="SwarmBench" /></a>
+  <a href="https://www.swebench.com/"><img src="assets/badges/swe-bench.svg" alt="SWE-bench" /></a>
+  <a href="https://os-world.github.io/"><img src="assets/badges/osworld.svg" alt="OSWorld" /></a>
+</p>
 
 ## Engineering Stack
 
@@ -40,7 +47,7 @@ AI benchmarking and agent evaluation across **Terminal-Bench 1.0–4.0, SwarmBen
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=d4a574" alt="Claude" />
-  <img src="https://img.shields.io/badge/Claude%20Agent%20SDK-191919?style=flat-square&logo=anthropic&logoColor=d4a574" alt="Claude Agent SDK" />
+  <a href="https://developers.openai.com/codex"><img src="assets/badges/codex.svg" alt="Codex" /></a>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/RAG-52b788?style=flat-square" alt="RAG" />
   <img src="https://img.shields.io/badge/Agents-40916c?style=flat-square" alt="Agents" />
