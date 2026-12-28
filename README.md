@@ -2,7 +2,7 @@
 
 **Software Engineer · AI Systems & Full-Stack Products**
 
-I architect and ship AI systems and full-stack products, with a focus on reliability, agent performance, and measurable outcomes.
+I architect and ship AI systems and full-stack products, combining engineering depth with an entrepreneurial approach to product development, reliability, and measurable outcomes.
 
 ## Selected Open-Source Work
 
