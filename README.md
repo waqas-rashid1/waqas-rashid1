@@ -8,6 +8,7 @@ I architect and ship AI systems and full-stack products, combining engineering d
 
 Currently developing:
 
+- **[Golden Blood](https://github.com/SincSol/golden-blood)** — A framework for Blood designed to let developers share app logic across desktop, web, and mobile while choosing their own UI library.
 - **[AgentTape](https://github.com/waqas-rashid1/agent-tape)** — Record and replay coding-agent runs to compare traces and verify fixes against recorded evidence.
 - **[Spec2Eval](https://github.com/waqas-rashid1/spec2eval)** — Turn agent failures and Git bug fixes into reproducible evaluation tasks with baseline-to-fix validation.
 - **[DeskBurrow](https://github.com/waqas-rashid1/deskburrow)** — A desktop workbench for coding agents, bringing activity, chats, and approvals into one place.
